@@ -1,0 +1,86 @@
+.header{
+  height: 66px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  background-color: rgb(253, 250, 250);
+  border-bottom-width: 1px;
+  border-bottom-color: rgb(148, 148, 148);
+  border-bottom-style: solid;
+  box-shadow: 1px 1px 4px ;
+  align-content: center;
+}
+.left-section{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+  margin-left: 15px;
+
+
+
+}
+.shop-plane{
+  line-height: 2;
+  font-size: 35px;
+  cursor: pointer;
+  display: flex;
+  margin-left: 4px;
+  font-family: 'Lucida Grande', Geneva;
+  font-weight: 50;
+  color: rgb(36, 36, 36);
+}
+.Clothing,
+.accessories,
+.input{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 18px;
+  margin-top: 25px;
+  cursor: pointer;
+}
+.search-button{
+  flex: 1;
+  max-width: 700px;
+  height: 29px;
+  margin-top: 16px;
+  border-width: 0;
+  background-color: rgba(231, 231, 231, 0.658);
+  border-radius: 5px;
+  padding-left: 57px;
+}
+.search-button::placeholder{
+  font-size:15px;
+  font-family: Roboto;
+  color: rgb(63, 63, 63);
+  font-weight: 600px;
+  font-weight:bold;
+}
+.middle-section{
+  display: flex;
+  flex: 1;
+}
+.right-section{
+  background-color: red;
+  height: 20px;
+  color: white;
+  border-radius: 15px;
+  margin-right: 57px;
+  margin-top: 5px;
+  font-size: large;
+  padding-bottom: 3px;
+  padding-top: 1px;
+  padding-left: 8px;
+  padding-right: 8px;
+  cursor: pointer;
+}
+.input-section{
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 4px;
+
+}
