@@ -1,11 +1,53 @@
 .main-section{
   display: flex;
   flex-direction: column;
-  
+
 
 }
 .text{
   font-size: xx-large;
   margin-left: 65px;
   display: flex;
+  flex-direction: row;
+}
+.images{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  gap: 12px;
+  margin-top: 9px;
+  margin-right: auto;
+  margin-left: 39px;
+}
+
+.images img {
+  max-width: 220px;
+  border-radius: 7px;
+}
+.block{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  box-shadow: 1px 3px 4px black;
+  padding-bottom: 17px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.pic-text1{
+  max-width: 150px;
+  font-size: 15px;
+  margin-left: 9px;
+  margin-top: 5px;
+}
+.pic-text2{
+  font-size: 13px;
+  font-weight: 250;
+  margin-left: 9px;
+  margin-top: 5px;
+}
+.pic-text3{
+  margin-left: 9px;
+  margin-top: 7px;
+  font-size: larger;
+  color: rgb(1, 95, 71);
 }
