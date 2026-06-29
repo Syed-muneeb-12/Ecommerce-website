@@ -1,0 +1,11 @@
+.main-section{
+  display: flex;
+  flex-direction: column;
+  
+
+}
+.text{
+  font-size: xx-large;
+  margin-left: 65px;
+  display: flex;
+}

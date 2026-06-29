@@ -1,0 +1,72 @@
+.banner-slider-container {
+  display: flex;
+  overflow: auto; /* This is essential to hide the "duplicated" slider until needed */
+  max-width: 1200px;
+  margin-top: 80px;
+  margin-right: auto;
+  margin-left: auto;
+  border-radius: 4px;
+  box-shadow: 1px 2px 4px black ;
+}
+.banner-slider-container::-webkit-scrollbar{
+  display: none;
+}
+
+.banner-track {
+  display: flex;
+  flex-shrink: 0;
+  animation: infinite-scroll 12s infinite linear; /* Prevents the images from squishing */
+}
+
+.banner-img {
+  width: 1200px;   /* Or whatever specific width you want each image to be */
+  height: 300px;
+  object-fit: cover; /* Ensures the image fills the area without stretching */
+}
+@keyframes infinite-scroll {
+  /* 1. Sequence of moves (each takes 2s, with 1s pause) */
+  0%, 23%   { transform: translateX(0); }
+  25%, 48%  { transform: translateX(-1200px); }
+  50%, 73%  { transform: translateX(-2400px); }
+  75%, 97%  { transform: translateX(-3600px); }
+  
+  /* 2. The Secret: The reset */
+  /* We jump from -3000px to 0px in 0% time (from 99% to 100%) */
+  99%, 100% { transform: translateX(-100%); }
+}
+
+
+.buttons{
+  display: flex;
+  justify-content:center;
+  margin-top: 40px;
+  gap: 18px;
+}
+.buttons button {
+  border: none;
+  outline: none;
+  /* Use background-color to make the dot visible */
+  background-color:rgb(138, 138, 138); 
+  width: 5px;  /* Set size */
+  height: 5px;
+  cursor: pointer;
+  border-radius: 50%; /* Makes it a circle/dot */
+  padding: 0;
+}
+
+/* This changes the dot color when you click/hold */
+.buttons button:active {
+ background-color: rgb(27, 27, 27) !important;
+}
+
+/* Update your animation to target background-color instead of color */
+@keyframes highlight-button {
+  0%, 23%    { background-color: black;  }
+  25%, 100%  {background-color: rgb(107, 107, 107); }
+}
+
+
+.btn-1 { animation: highlight-button 12s infinite;}
+.btn-2 { animation: highlight-button 12s 3s infinite; } /* Offset by 3s */
+.btn-3 { animation: highlight-button 12s 6s infinite; } /* Offset by 6s */
+.btn-4 { animation: highlight-button 12s 9s infinite; } /* Offset by 9s */

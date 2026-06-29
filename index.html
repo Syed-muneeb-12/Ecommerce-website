@@ -4,7 +4,10 @@
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="general.css">
     <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="banner-slide.css">
+    <link rel="stylesheet" href="banner-slider.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
     <title>Ecommerce-Website</title>
   </head>
   <body>
@@ -30,13 +33,36 @@
       </div>
     </div>
 
-
     <div class="main-section">
-      <div class="banner-slider">
-      <img src="pictures/img1.png" class="pic-1-icon">
+  <div class="banner-slider-container">
+    <div class="banner-track" id="slider-primary">
+      <img src="pictures/img1.png" class="banner-img" alt="Description 1">
+      <img src="pictures/img2.png" class="banner-img" alt="Description 2">
+      <img src="pictures/img3.png" class="banner-img" alt="Description 3">
+      <img src="pictures/img4.png" class="banner-img" alt="Description 4">
     </div>
+    
+    <div class="banner-track" aria-hidden="true">
+      <img src="pictures/img1.png" class="banner-img" alt="">
+      <img src="pictures/img2.png" class="banner-img" alt="">
+      <img src="pictures/img3.png" class="banner-img" alt="">
+      <img src="pictures/img4.png" class="banner-img" alt="">
+    </div>
+  </div>
 
-    </div>
+
+  <div class="buttons">
+    <button class="btn-1"></button>
+    <button class="btn-2"></button>
+    <button class="btn-3"></button>
+    <button class="btn-4"></button>
+  </div>
+
+  <div class="text">
+    CLOTHING For Men and Women
+  </div>
+</div>
+
 
 
 
