@@ -1,0 +1,41 @@
+.support{
+background-color: black;
+position: relative;
+display: block;
+margin-bottom: 0px;
+height:320px;
+margin-top: 60px;
+align-items: center;
+justify-content: center;
+}
+.tech-support p ,
+.tech-support-2 p{
+  color: white;
+}
+.tech-support{
+  display: flex;
+  flex: 1;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 74px;
+  justify-content:center;
+  padding-left: 70px;
+  padding-right: 70px;
+  padding-top: 50px;
+}
+.tech-support-2{
+  display: flex;
+  flex: 1;
+  justify-content: space-betweenS;
+  gap: 101px;
+  grid-template-columns:1fr 1fr 1fr 1fr;
+  padding-left: 28%;
+  padding-right: 70px;
+  
+}
+.tech-support-2 p{
+
+  margin-left: 5px;
+  font-size: smaller;
+  margin-right: 3px;
+
+}
