@@ -27,6 +27,9 @@
 
 
 }
+.left-section a{
+  text-decoration: none;
+}
 .shop-plane{
   line-height: 2;
   font-size: 35px;

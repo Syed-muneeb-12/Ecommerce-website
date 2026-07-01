@@ -39,4 +39,15 @@ padding-right: 350px;
   color: rgba(94, 94, 94, 0.774);
 }
 
+.info{
+  color: white;
+  background-color: black;
+  display: flex;
+  gap: 12px;
+  font-size: smaller;
+  justify-content: center;
+  padding-bottom: 30px;
+  padding-top: 0;
+}
+
 
