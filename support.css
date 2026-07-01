@@ -46,8 +46,28 @@ padding-right: 350px;
   gap: 12px;
   font-size: smaller;
   justify-content: center;
-  padding-bottom: 30px;
+  padding-bottom: 10px;
   padding-top: 0;
+}
+.info a{
+  text-decoration: none;
+}
+.id{
+  background: linear-gradient(to bottom, #000000 50%, #ffffff 50%);
+  background-size: 100% 200%;
+  background-position: top center;
+  transition: background-position 0.4s ease;
+  
+  /* Styling for appearance */
+  padding: 5px 10px;
+  color: white;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+.id:hover {
+  background-position: bottom center;
+  color: black;
 }
 
 
